@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://smartseat-882n.onrender.com";
 
 let token = localStorage.getItem("smartseatToken") || "";
 let currentUser = JSON.parse(
