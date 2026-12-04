@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+h2 {
+    color: #172554;
+    margin-bottom: 18px;
+    font-size: 23px;
+}
+
+h3 {
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 19px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 7px 4px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.event-card,
+.booking-card,
+.hold-card {
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 17px;
+}
+
+.event-card p,
+.booking-card p,
+.hold-card p {
+    margin: 7px 0;
+}
+
+.hold-card {
+    background: #eff6ff;
+    border-color: #93c5fd;
+}
+
+.confirm-button {
+    background: #15803d;
+}
+
+.confirm-button:hover {
+    background: #166534;
+}
+
+#authMessage {
+    margin-top: 12px;
+    color: #15803d;
+    font-weight: bold;
+}
+
+#logoutButton {
+    background: #dc2626;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+}

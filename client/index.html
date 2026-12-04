@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSeat - Event Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SmartSeat</h1>
+        <p>Smart Event Booking & Reservation System</p>
+    </header>
+
+    <main>
+        <!-- Login Section -->
+        <section class="auth-section">
+            <h2>Login</h2>
+
+            <input type="email" id="email" placeholder="Enter email">
+            <input type="password" id="password" placeholder="Enter password">
+
+            <button onclick="login()">Login</button>
+
+            <p id="authMessage"></p>
+        </section>
+
+        <!-- Available Events Section -->
+        <section class="events-section">
+            <h2>Available Events</h2>
+
+            <button onclick="loadEvents()">Refresh Events</button>
+
+            <div id="eventsList">
+                <p>Please log in or refresh events.</p>
+            </div>
+        </section>
+
+        <!-- My Active Holds Section -->
+        <section class="holds-section">
+            <h2>My Active Holds</h2>
+
+            <div id="holdsList">
+                <p>No active holds yet.</p>
+            </div>
+        </section>
+
+        <!-- My Bookings Section -->
+        <section class="bookings-section">
+            <h2>My Bookings</h2>
+
+            <button onclick="loadBookings()">View My Bookings</button>
+
+            <div id="bookingsList"></div>
+        </section>
+
+        <!-- Logout Button -->
+        <button id="logoutButton" onclick="logout()" hidden>
+            Logout
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
